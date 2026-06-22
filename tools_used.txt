@@ -1,0 +1,15 @@
+MEGA12 (Software GUI)
+SWISS-MODEL (web server)
+Alpha-Fold (web server)
+DeepPk (web server)
+Prankweb (web server)
+Cresset-Flare (software GUI)
+AutoDock 4 (Software GUI)
+Autodock Vina (Software GUI)
+PYRX (Software GUI)
+AMDock v1.0 (software GUI)
+PADEL v1.1 (AI-assisted scripts)
+Python 3.9 (AI-assisted scripts)
+RDKit 2023.09 (AI-assisted)
+scikit-learn 1.3.0
+pandas 2.0.0
