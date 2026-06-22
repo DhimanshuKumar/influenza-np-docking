@@ -103,17 +103,19 @@ influenza-np-docking/
 
 └── step_by_step/
 
-├── 01_protein_prep.md
+├── 01_phylogenetic_analysis.md
 
-├── 02_ligand_prep.md
+├── 02_protein_prep.md
 
-├── 03_docking_AMDock.md
+├── 03_ligand_prep.md
 
-├── 04_Fpocket_analysis.md
+├── 04_docking_AMDock.md
 
-├── 05_ADMET_PADEL.md
+├── 05_Fpocket_analysis.md
 
-└── 06_QSAR_modeling.md
+├── 06_ADMET_PADEL.md
+
+└── 07_QSAR_modeling.md
 
 
 ## 📖 How to Reproduce
@@ -140,7 +142,7 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 **Dhimanshu Kumar**
 
-PhD Researcher | Amity University Punjab
+PhD Scholar [2025-2028] | Amity University Punjab
 
 Email: kumardhimanshu3@gmail.com
 
